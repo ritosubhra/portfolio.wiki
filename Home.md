@@ -25,10 +25,13 @@ The 3 parts of this projects are:
 * You will need some tokens to pay for the smart contract deployments and bridge transactions.
 
 ## Tasks Overview
-1.	Create two ERC20 token contracts for the Ethereum chain and destination chain
-2.	Deploy contracts on the testnets
-3.	Create a frontend Web App to transfer tokens
-4.	Create a backend job to run the process
+**1.	[Create two ERC20 token contracts for the Ethereum chain and destination chain](https://github.com/ritosubhra/portfolio/wiki/Home/_edit#task-1-create-erc-20-token-contracts-for-ethereum-chain-and-destination-chain)**
+
+**2.	[Deploy contracts on the testnets](https://github.com/ritosubhra/portfolio/wiki/Home/_edit#task-2-deploy-contracts-on-the-testnets)**
+
+**3.	[Create a frontend Web App to transfer tokens](https://github.com/ritosubhra/portfolio/wiki/Home/_edit#task-3-create-frontend-web-app-to-transfer-tokens)**
+
+**4.	[Create a backend job to run the process](https://github.com/ritosubhra/portfolio/wiki/Home/_edit#task-4-create-a-backend-job-to-run-the-process)**
 
 ## Task 1: Create ERC 20 Token Contracts for Ethereum Chain and Destination Chain
 
