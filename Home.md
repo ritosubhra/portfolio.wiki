@@ -139,7 +139,7 @@ After completing all these complex steps:
 * Check the process for bugs and errors.
 * Before launching the Web App, check if the bridge is working properly through different modes of beta testing. 
 
-(Brand Name) is the Leading Blockchain as a Service Platform
+## (Brand Name) is the Leading Blockchain as a Service Platform
 
 The bridge plays a vital role when interoperability and scalability negatively impact the blockchain industry. (Brand Name) comes with a solution to help blockchain startups, and enterprises build, deploy and manage decentralized apps and blockchain networks. It is a low code automation platform that helps in advanced analytics and monitoring of networks and nodes. It supports Decentralized Finance (DeFi) space with trusted nodes, storage, and smart contracts. For more details, schedule a free call with a DeFi specialist.
 
